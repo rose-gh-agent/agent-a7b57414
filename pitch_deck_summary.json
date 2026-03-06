@@ -1,0 +1,93 @@
+{
+  "company": "Rose Labs",
+  "tagline": "Personal Superintelligence",
+  "website": "roselabs.ai",
+  "location": "San Francisco, CA",
+
+  "product_description": {
+    "what_they_do": "Rose Labs builds a consumer-ready AI agent network that solves complex, real-world tasks by deploying hundreds of parallel agents with deep integrations into user context (browser, phone, SMS, credentials).",
+    "value_proposition": "Existing AI assistants fail at complex real-world tasks because they lack (1) integration with the necessary tools and context pipelines, and (2) the ability to scale agents in a generalizable, cost-efficient way. Rose Labs solves both by combining cloud-based agent parallelization with deep context integration (credential sync, browser use, phone, SMS).",
+    "key_technology": [
+      {
+        "name": "Rose-Decompose",
+        "description": "A fine-tuned model that recursively breaks complex goals into parallelizable sub-tasks. Ensures decompositions are Mutually Exclusive (no duplicated work), Collectively Exhaustive (all sub-tasks complete the parent), and Complexity Reducing (each sub-task is simpler than the parent). Trained on 500 real user tasks with a custom Bradley-Terry reward model and optimized with GEPA."
+      },
+      {
+        "name": "Computer-to-Cloud Sync",
+        "description": "Infrastructure for scaling agent parallelism with seamless state sync between local and cloud execution environments."
+      },
+      {
+        "name": "SOTA Browser Agent",
+        "description": "Custom prompt-braiding algorithm for escaping single-model-provider minima. Browser agents that converge to the correct answer over time."
+      },
+      {
+        "name": "Live Integrations",
+        "description": "SMS, phone calling, and Claude Code integrations — real-world tool integrations fine-tuned and ready to use out of the box."
+      }
+    ],
+    "competitive_differentiator": "Rose Labs is positioned highest on both axes of Parallelization and Context Integration compared to competitors (Kimi-2.5, Cursor, Claude Code, ChatGPT, OpenClaw). It is the only platform offering 100s of parallel agents with credential sync, browser use, phone, and SMS for real-world task execution at scale."
+  },
+
+  "traction": {
+    "product_status": "Live in production at roselabs.ai",
+    "key_metrics": [
+      "Real users completing real tasks on roselabs.ai daily",
+      "Autonomous agents running in production daily"
+    ],
+    "benchmarks": {
+      "rose_decompose_elo": 1251,
+      "rose_decompose_all3_pass": "85.6%",
+      "rose_decompose_tree_pass_d3": "13.25%",
+      "comparison": [
+        { "model": "Opus 4.6", "elo": 1000, "all3_pass": "63.8%", "tree_pass_d3": "0.29%" },
+        { "model": "Gemini 3 Pro", "elo": 530, "all3_pass": "68.7%", "tree_pass_d3": "0.76%" },
+        { "model": "GPT 5.2", "elo": 864, "all3_pass": "64.9%", "tree_pass_d3": "0.36%" },
+        { "model": "Kimi 2.5", "elo": 716, "all3_pass": "57.5%", "tree_pass_d3": "0.08%" }
+      ],
+      "headline_stat": "Rose-Decompose achieves a 45x higher success rate than Opus 4.6 on deep recursive plans (Tree Pass depth=3)."
+    },
+    "notable_backers": ["Michael Seibel", "Connie Chan (A16Z)", "Y Combinator"]
+  },
+
+  "team": {
+    "founders": [
+      {
+        "name": "Andy Prevalsky",
+        "title": "Founder & CEO",
+        "background": [
+          "Founded Hotplate (YC S20) — led engineering, product & strategy from zero to PMF; now 7-figure ARR and profitable",
+          "10 years ML experience: HFT models (LSTMs, RNNs, Markov Chains), custom ML pipelines at Hotplate that found 90% of users, voice pipelines as Staff Eng at Vapi",
+          "Ex-Google, Ex-Meta AI"
+        ],
+        "mentorship": "Mentored by Michael Seibel for 6 years",
+        "contact": "andy@roselabs.ai",
+        "linkedin": "linkedin.com/in/andyprevalsky"
+      }
+    ]
+  },
+
+  "the_ask": {
+    "round": "Pre-Seed",
+    "funding_amount": "$1.5M",
+    "target_valuation": "Not explicitly stated in the deck",
+    "use_of_funds": [
+      {
+        "category": "Compute",
+        "description": "GPU infrastructure for Task Decomposition research & inference"
+      },
+      {
+        "category": "Hiring",
+        "description": "Engineering and research talent to accelerate development"
+      }
+    ]
+  },
+
+  "strategy": {
+    "how_they_win": [
+      "Ship the first consumer-ready mass agent network (live at roselabs.ai — 100s of parallel agents with deep integrations, shipping daily)",
+      "Focus research narrowly on task decomposition (the bottleneck to scaling agent networks)",
+      "Create the industry benchmark for long-horizon tasks (no standard exists for measuring real-world, long-horizon agent performance across parallel workflows)",
+      "Build the agent-to-agent communication protocol (agents that can pass knowledge between each other securely, creating agent network effects)"
+    ]
+  }
+}
